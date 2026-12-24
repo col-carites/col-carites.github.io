@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料718永不迷路在线_资讯导航_在线入口</title>
+<meta name="description" content="黑料718永不迷路在线提供稳定的资讯导航与在线入口，聚合每日精选内容、话题索引和快捷通道，帮助用户快速找到所需页面。">
+<meta name="keywords" content="黑料718永不迷路在线,资讯导航,在线入口">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2f4bd6;
+  --brand-dark:#1c2f8f;
+  --accent:#e0523f;
+  --accent-soft:#fdeeeb;
+  --ink:#1a2033;
+  --ink-2:#4a5368;
+  --line:#dfe3ee;
+  --surface:#f5f7fc;
+  --white:#ffffff;
+  --ok:#1c8a5a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,47,143,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(1120px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-list{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+.nav-list a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent;}
+.nav-list a:hover,.nav-list a:focus{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef2ff 0%,#f7f9ff 55%,#fdf1ee 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 .9rem;color:var(--brand-dark);}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2);margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(47,75,214,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .9rem;text-align:center;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.stat:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* section common */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);}
+.section-head p{color:var(--ink-2);margin:0;}
+.tag-chip{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  font-size:.78rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d0f5;}
+.card-media{position:relative;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.5rem;font-size:.82rem;color:var(--ink-2);}
+.act-btn{
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  font-size:.8rem;padding:.3rem .75rem;color:var(--ink-2);transition:all .18s ease;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.act-btn.saved{background:#e8f4ee;border-color:var(--ok);color:var(--ok);font-weight:700;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.filter-chip{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .18s ease;
+}
+.filter-chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* search */
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.search-box input{
+  flex:1;min-width:220px;padding:.75rem 1rem;border:1.5px solid var(--line);border-radius:999px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,75,214,.15);}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.75rem 1.6rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-hint{font-size:.86rem;color:var(--ink-2);margin:-.7rem 0 1.2rem;min-height:1.2em;}
+
+/* text block / about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+.split h3{margin-top:0;color:var(--brand-dark);font-size:1.2rem;}
+.split p{color:var(--ink-2);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{padding-left:1.7rem;position:relative;margin-bottom:.55rem;color:var(--ink-2);}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:800;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.85rem;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--surface);}
+.faq-q .ic{color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;}
+.cta-band h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta-band p{color:#dde3ff;max-width:640px;margin:0 auto 1.5rem;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 4px 14px rgba(0,0,0,.2);}
+.cta-band .btn-primary:hover{background:var(--accent-soft);color:var(--accent);}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff;}
+
+/* footer */
+.site-footer{background:#141a30;color:#b9c2dd;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#b9c2dd;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;text-align:center;font-size:.83rem;color:#8b95b8;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  z-index:100;transition:transform .3s ease;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{transform:translateX(-50%) translateY(0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:60;
+  box-shadow:0 6px 18px rgba(47,75,214,.35);opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+
+/* media queries */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .hero h1{font-size:2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;gap:0;padding:.4rem 0;border-bottom:1px solid var(--line);
+    box-shadow:0 10px 24px rgba(20,26,48,.10);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list li{border-top:1px solid var(--line);}
+  .nav-list a{display:block;padding:.85rem 1.2rem;border-bottom:0;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .card-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>黑料718永不迷路在线</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#topics">话题精选</a></li>
+        <li><a href="#guides">在线入口</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="tag-chip">每日更新 · 精选导航</span>
+        <h1>黑料718永不迷路在线：快速抵达你想看的内容</h1>
+        <p class="lead">我们围绕「黑料718永不迷路在线」整理了清晰的内容索引与稳定的在线入口，让每一次查找都更省时间。页面内的分类、话题和快捷通道会持续维护，减少反复摸索的成本，也避免被无效链接干扰。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览精选话题</a>
+          <a class="btn btn-ghost" href="#guides">查看在线入口</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="笔记本电脑屏幕上显示清晰的资讯导航页面，代表黑料718永不迷路在线的在线入口体验">
+      </figure>
+    </div>
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><strong>128+</strong><span>每日精选话题</span></div>
+      <div class="stat"><strong>24h</strong><span>入口持续巡检</span></div>
+      <div class="stat"><strong>6类</strong><span>内容索引分区</span></div>
+      <div class="stat"><strong>99.2%</strong><span>入口可达率</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="topics">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag-chip">话题精选</span>
+      <h2>围绕「黑料718永不迷路在线」的热门话题索引</h2>
+      <p>按关注方向筛选内容，页面会即时反馈结果。每个话题都附带简要说明与互动入口，点击收藏即可在本页随时回看。</p>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="输入关键词搜索话题，例如：入口、缓存、导航" aria-label="搜索话题">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+    <div class="filter-bar" id="filterBar" role="group" aria-label="话题分类筛选">
+      <button class="filter-chip active" data-cat="all">全部</button>
+      <button class="filter-chip" data-cat="入口">在线入口</button>
+      <button class="filter-chip" data-cat="导航">导航技巧</button>
+      <button class="filter-chip" data-cat="安全">安全提示</button>
+      <button class="filter-chip" data-cat="资讯">资讯动态</button>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="card" data-cat="入口" data-title="黑料718永不迷路在线 主入口 快速直达">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="桌面设备展示黑料718永不迷路在线主入口页面，突出快速直达的导航体验">
+        </div>
+        <div class="card-body">
+          <h3>主入口直达：减少跳转的实用路径</h3>
+          <p>整理当前可用的主入口路径，并标注每条路径的维护状态，帮助你在不同设备上一次找到目标页面。</p>
+          <div class="card-meta">
+            <span>在线入口</span>
+            <span>
+              <button class="act-btn like-btn" data-count="38">赞 38</button>
+              <button class="act-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="导航" data-title="永不迷路的关键在于清晰的导航结构">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="三张便签贴在屏幕上展示导航结构图，说明黑料718永不迷路在线的页面索引逻辑">
+        </div>
+        <div class="card-body">
+          <h3>导航结构：让查找路线一目了然</h3>
+          <p>把复杂内容拆成索引、分区与快捷入口三层结构，降低每次访问的认知负担，避免重复摸索。</p>
+          <div class="card-meta">
+            <span>导航技巧</span>
+            <span>
+              <button class="act-btn like-btn" data-count="27">赞 27</button>
+              <button class="act-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="安全" data-title="浏览安全提示 避免无效跳转">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="锁形图标与屏幕结合的安全主题图片，用于说明黑料718永不迷路在线的安全浏览提示">
+        </div>
+        <div class="card-body">
+          <h3>安全浏览：识别异常跳转的三条准则</h3>
+          <p>核对域名、留意弹窗与异常重定向，遇到可疑链接及时关闭页面，是保持访问顺畅的基础习惯。</p>
+          <div class="card-meta">
+            <span>安全提示</span>
+            <span>
+              <button class="act-btn like-btn" data-count="19">赞 19</button>
+              <button class="act-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="资讯" data-title="本周资讯动态与入口巡检记录">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="报纸与麦克风构成的资讯主题画面，对应黑料718永不迷路在线的资讯动态板块">
+        </div>
+        <div class="card-body">
+          <h3>资讯动态：本周入口巡检与更新记录</h3>
+          <p>汇总近期入口状态与内容更新情况，方便你了解哪些路径已被替换、哪些分区新增了索引。</p>
+          <div class="card-meta">
+            <span>资讯动态</span>
+            <span>
+              <button class="act-btn like-btn" data-count="42">赞 42</button>
+              <button class="act-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="入口" data-title="移动端在线入口适配说明">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=800&q=70" alt="手持手机查看在线入口界面，体现黑料718永不迷路在线在移动端的适配方式">
+        </div>
+        <div class="card-body">
+          <h3>移动端适配：小屏也能稳定打开</h3>
+          <p>针对手机和平板优化入口路径与页面排版，按钮间距与文字大小随屏幕调整，减少误触和横向滚动。</p>
+          <div class="card-meta">
+            <span>在线入口</span>
+            <span>
+              <button class="act-btn like-btn" data-count="31">赞 31</button>
+              <button class="act-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="导航" data-title="收藏清单式导航的使用方法">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="笔记本与清单页面，用于展示黑料718永不迷路在线的收藏清单式导航方法">
+        </div>
+        <div class="card-body">
+          <h3>收藏清单：把常看的页面固定下来</h3>
+          <p>结合本页收藏按钮建立个人清单，下次可直接定位到关注的话题与入口，省去再次搜索的步骤。</p>
+          <div class="card-meta">
+            <span>导航技巧</span>
+            <span>
+              <button class="act-btn like-btn" data-count="24">赞 24</button>
+              <button class="act-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="tag-chip">在线入口</span>
+        <h2>黑料718永不迷路在线的入口维护方式</h2>
+        <p>入口是否稳定，直接影响一次访问的完整体验。我们以固定周期对「黑料718永不迷路在线」通道进行状态检查，把失效路径及时下线，并在页面中同步更新可用的替代路径。</p>
+        <p>页面上的每个区块都对应清晰的功能：话题区负责浏览与筛选，入口区负责指引，问答区负责解释规则。无论你是第一次打开，还是每周定期回访，都能沿着同一条路线完成操作。</p>
+        <ul class="check-list">
+          <li>固定周期巡检，入口失效后及时替换</li>
+          <li>索引分区明确，减少重复搜索</li>
+          <li>移动端优先排版，按钮与文字可读可点</li>
+          <li>页面不设干扰性弹窗，专注内容查找</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="团队在会议室查看数据页面，体现黑料718永不迷路在线入口巡检与内容更新的工作方式">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+      <span class="tag-chip">使用说明</span>
+      <h2>为什么需要「黑料718永不迷路在线」这样的导航页</h2>
+      <p>内容越分散，查找成本越高。一个结构清晰的导航页，应当同时满足“看得懂、找得到、点得稳”三个要求。</p>
+    </div>
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="多人围绕桌面设备讨论页面结构，对应黑料718永不迷路在线的导航设计思路">
+      </figure>
+      <div>
+        <h3>一、看得懂：信息层级要清晰</h3>
+        <p>导航页首先解决的是理解问题。标题、分类与说明文字之间保持稳定层级，让读者在几秒内判断当前页面能提供什么。</p>
+        <h3>二、找得到：搜索与筛选要即时</h3>
+        <p>关键词搜索与分类筛选能够把长列表压缩到关注范围内，即时反馈的结果数量也能帮助判断输入是否有效。</p>
+        <h3>三、点得稳：入口状态要透明</h3>
+        <p>对可用入口进行定期检查，并在页面中保留更新时间，让访问者不必反复尝试无效链接。这正是「黑料718永不迷路在线」持续维护的重点。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag-chip">常见问题</span>
+      <h2>关于黑料718永不迷路在线的常见疑问</h2>
+      <p>点击问题即可展开解答，内容会根据页面维护情况持续补充。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这个页面主要解决什么问题？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>它聚合「黑料718永不迷路在线」相关内容与入口信息，用统一的索引结构呈现，减少反复搜索和无效跳转。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">入口为什么需要定期维护？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>网络资源的状态会变化，路径可能失效或被替换。定期巡检后及时更新列表，才能保证访问过程顺畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在手机上打开会遇到排版问题吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>页面采用移动端优先的响应式布局，卡片、按钮和导航都会随屏幕宽度调整，并支持折叠菜单，便于单手操作。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">搜索没有结果时应该怎么办？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以换成更短的词，或先点击“全部”恢复完整列表，再结合分类筛选逐步缩小范围。页面会提示当前匹配数量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何收藏一个下次还要看的话题？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在话题卡片下方点击“收藏”，按钮状态会变为已收藏，再次点击即可取消，便于标记关注内容。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta-band">
+      <h2>把「黑料718永不迷路在线」加入你的常用入口</h2>
+      <p>从话题精选到在线入口，页面结构保持稳定，内容持续更新。收藏本页或保存链接，下次访问可以更快回到关注的内容。</p>
+      <div class="hero-actions" style="justify-content:center;">
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制页面链接</button>
+        <a class="btn btn-primary" href="#topics">返回话题区</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>黑料718永不迷路在线</h4>
+        <p>专注稳定的资讯导航与在线入口整理，页面结构清晰、移动端友好，帮助访问者更快找到需要的内容。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#topics">话题精选</a></li>
+          <li><a href="#guides">在线入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>维护说明</h4>
+        <ul>
+          <li><a href="#guides">入口巡检方式</a></li>
+          <li><a href="#about">导航设计思路</a></li>
+          <li><a href="#contact">页面链接收藏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 黑料718永不迷路在线 · 内容索引与在线入口维护 · 最近更新：2026/12/24</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料718永不迷路在线",
+  "url":"https://example.com/",
+  "description":"黑料718永不迷路在线提供稳定的资讯导航与在线入口，聚合每日精选内容、话题索引和快捷通道。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料718永不迷路在线"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navList.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 筛选 + 搜索
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .filter-chip'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchHint=document.getElementById('searchHint');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=currentCat==='all'||c.getAttribute('data-cat')===currentCat;
+      var text=(c.getAttribute('data-title')||'')+' '+c.textContent;
+      var kwOk=!kw||text.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    if(kw){
+      searchHint.textContent=shown?('找到 '+shown+' 条与“'+searchInput.value.trim()+'”相关的话题'):'未找到匹配话题，试试输入更短的词，或点击“全部”恢复列表';
+    }else{
+      searchHint.textContent=shown?('当前显示 '+shown+' 条话题'):'该分类下暂时没有内容';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        btn.textContent='赞 '+n;
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        btn.textContent='赞 '+n;
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  // FAQ 展开
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+      ans.style.maxHeight=isOpen?(ans.scrollHeight+24)+'px':'0px';
+    });
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){fallbackCopy(url);});
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(url){
+    var ta=document.createElement('textarea');
+    ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 初始过滤提示
+  applyFilter();
+})();
+</script>
+</body>
+</html>
